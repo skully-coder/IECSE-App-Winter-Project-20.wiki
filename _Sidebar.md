@@ -2,6 +2,6 @@
 
 [Home](https://github.com/skully-coder/IECSE-App-Winter-Project-20/wiki)
 
-* Week 0
-    * [Introduction-to-Git](https://github.com/skully-coder/IECSE-App-Winter-Project-20/wiki/Introduction-to-Git)
-    * [Flutter - Installation and Setup](https://github.com/skully-coder/IECSE-App-Winter-Project-20/wiki/Flutter---Installation-and-Setup)
+## Week 0
+* [Introduction-to-Git](https://github.com/skully-coder/IECSE-App-Winter-Project-20/wiki/Introduction-to-Git)
+* [Flutter - Installation and Setup](https://github.com/skully-coder/IECSE-App-Winter-Project-20/wiki/Flutter---Installation-and-Setup)
