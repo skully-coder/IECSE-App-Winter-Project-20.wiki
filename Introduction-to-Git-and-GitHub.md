@@ -2,8 +2,7 @@
 
 ## ![Github-logo](https://cdn4.iconfinder.com/data/icons/iconsimple-logotypes/512/github-512.png)
 
-**Github** is a free and open-source version control system, that helps you keep track of changes to files in a 
-  filesystem or repository over time. It helps you track all the changes made to a file or a directory in general, thus enabling development in teams or organizations. Git comes with the git-shell which has a set of commands that can help you perform different operations on your repositories. Github is a service that hosts your repositories online and lets you collaborate with others through it. You can use Github through the browser or the git-shell on your pc.
+**Git** is a free and open-source version control system, that helps you keep track of changes to files in a filesystem or repository over time. It helps you track all the changes made to a file or a directory in general, thus enabling development in teams or organizations. Git comes with the git-shell which has a set of commands that can help you perform different operations on your repositories. Github is a service that hosts your repositories online and lets you collaborate with others through it. You can use Github through the browser or the git-shell on your pc.
 
 ## How to Install Git and Github
 
