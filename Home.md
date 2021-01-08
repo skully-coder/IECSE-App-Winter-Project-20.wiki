@@ -1,4 +1,7 @@
-# Welcome to the IECSE-App-Winter-Project-20 Wiki!  
-We will be posting the links to all the tasks here
+# Welcome to the IECSE-App-Winter-Project-20 Wiki!
+ 
+We will be posting the links to all the tasks here.
+## Week 0
 
 * [Introduction to Git](https://github.com/skully-coder/IECSE-App-Winter-Project-20/wiki/Introduction-to-Git)
+* [Flutter Installation and Setup](https://github.com/skully-coder/IECSE-App-Winter-Project-20/wiki/Flutter---Installation-and-Setup)
