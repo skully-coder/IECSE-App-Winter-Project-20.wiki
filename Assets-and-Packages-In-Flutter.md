@@ -3,7 +3,7 @@
 **Assets** are components of the app that are not coded by us but are required in the app, such as _images_ and _fonts_.  
 ### Adding Assets
 To add assets in our app we will follow these steps :
-* First create an `assets` folder in the root directory of the app, and add the image(s) or fonts required by your app in this folder
+* First create an `assets` folder in the root directory of the app, and add the image(s) or fonts required by your app in this folder  
   ![asset_1](https://github.com/skully-coder/IECSE-App-Winter-Project-20/blob/main/Wiki%20Images/assets_1.png)  
 * Now open the `pubspec.yaml` file. This file specifies all the dependencies, assets, etc. which are needed for your app. Here is the code for the ` 
   `pubspec.yaml` file:
