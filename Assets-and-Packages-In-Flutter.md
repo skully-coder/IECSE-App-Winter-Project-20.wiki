@@ -53,6 +53,14 @@ dependencies:
   cupertino_icons: ^1.0.1
   url_launcher: ^5.7.10
 ```
+_There is an easier way to add packages to `pubspec.yaml` in VSCode. For this, you must install the `Pubspec Assist` plugin from the VSCode Marketplace. To use this plugin, use the keyboard shortcut `Ctrl + Shift + P`. This opens up a command line at the top of the screen. Type `Pubspec Assist: Add/update dependencies` and press `Enter`. You will be prompted to type the name of the package you want to include in the app. This command will automatically fetch the latest version of the package. Head over to [pub.dev](https://pub.dev/) to explore different packages._  
+_Another way to add packages is to type in the package name, without mentioning the version. This instructs pub to automatically fetch the latest version of the package._ 
+```YAML
+cupertino_icons:
+url_launcher:
+```
+
+_But, for both of these methods to work, you need to be connected to the Internet._
 
 ### Importing Packages
 To use these packages, we have to import them in our `main.dart` file.
