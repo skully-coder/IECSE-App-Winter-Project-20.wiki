@@ -1,6 +1,6 @@
 # Assets And Packages In Flutter  
 ## Assets : 
-**Assets** are components of the app that are not coded by us but are required in the app, such as _images_ and _fonts_ in the app.  
+**Assets** are components of the app that are not coded by us but are required in the app, such as _images_ and _fonts_.  
 ### Adding Assets
 To add assets in our app we will follow these steps :
 * First create an `assets` folder in the root directory of the app, and add the image(s) or fonts required by your app in this folder
