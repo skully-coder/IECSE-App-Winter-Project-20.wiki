@@ -15,7 +15,7 @@ Once you are done reading about the OOP concepts , you can practise and get fami
 * Operators till sub-topic **Conditional Expressions**
 * Control Flow Statements
 * Exceptions
-* Classes till subtopic** Extending a Class**
+* Classes till subtopic **Extending a Class**
 
 Dont dive too much into dart as some things might be totally new. Your Dart skills will keep on improving while working on flutter projects too. 
 
