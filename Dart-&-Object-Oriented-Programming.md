@@ -7,6 +7,16 @@ Flutter uses a programming language called **Dart**, which is an OOP language. T
 We recommend that you go through it and understand the concepts rather than focusing on the language in use. 
 
 # Dart
-Once you are done reading about the OOP concepts , you can practise and get familiar with Dart language too. [Here's](https://dart.dev/guides/language/language-tour) the link for it. There is no limitation on learning and trying new things but we recommend you to read atleast till **Lists** from the table of contents.
+Once you are done reading about the OOP concepts , you can practise and get familiar with Dart language too. [Here's](https://dart.dev/guides/language/language-tour) the link for it. There is no limitation on learning and trying new things but we recommend you to read atleast these topics from the table of contents.
+* Basic Dart Program
+* Keywords
+* Built-in types till subtopic **Lists**
+* Functions : **Parameters and main function**
+* Operators till sub-topic **Conditional Expressions**
+* Control Flow Statements
+* Exceptions
+* Classes till subtopic** Extending a Class**
+
+Dont dive too much into dart as some things might be totally new. Your Dart skills will keep on improving while working on flutter projects too. 
 
 Feel free to reach out to us with any doubts you face , however silly they might be.
