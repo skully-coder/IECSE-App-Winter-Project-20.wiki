@@ -17,6 +17,6 @@ Once you are done reading about the OOP concepts , you can practise and get fami
 * Exceptions
 * Classes till subtopic **Extending a Class**
 
-Dont dive too deep into Dart Language as some things might be totally new. Also your Dart skills will keep on improving while working on flutter projects too. 
+Dont dive too deep into Dart Language as some concepts might be totally new to you. Also your Dart skills will keep on improving while working on flutter projects too. 
 
 Feel free to reach out to us with any doubts you face , however silly they might be.
