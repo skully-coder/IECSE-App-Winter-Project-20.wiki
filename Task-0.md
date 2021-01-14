@@ -11,7 +11,7 @@ It's time for your first task for the Bootcamp! Please note that you will be usi
   ```Markdown
      ![image-name](<image-link-here>)                           //here (<image-link> will be the GitHub link of the image)
   ```
-* Do not worry if you are unable to see the preview of the image, once you push the markdown to GitHub, it will be visible.
+* Do not worry if you are unable to see the preview of the image in the Markdown, once you push the markdown to GitHub, it will be visible.
 * If you have not yet created your branch on the repo yet, then do so using the resources provided above.
 * Move the file to the cloned repository on your local machine, and then add it to the repo by repeating the same process as above.
 * Since this is the first task we have provided you with the solution along with the task. You can see how it is done by switching to my branch, i.e, `Abhinav-Agrawal` and view the folder structure and Markdown file
