@@ -13,7 +13,8 @@ Make sure that you document your progress, in the Markdown file that you created
 // task description here
 
 ## App Screenshots:
-// app screenshots here
+// app screenshots here, please note than the screenshots should be appropriate in size so that they take a maximum of 2 rows.
+// the number of screenshots to be added is entirely up to you, but make sure than there is at least one.
 
 ## Packages/Assets Used:
 // mention all the packages and assets used 
