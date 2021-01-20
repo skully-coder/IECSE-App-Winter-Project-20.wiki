@@ -12,3 +12,4 @@
 * [Assets and Packages in Flutter](https://github.com/skully-coder/IECSE-App-Winter-Project-20/wiki/Assets-and-Packages-In-Flutter)
 * [Widgets in Flutter 1](https://github.com/skully-coder/IECSE-App-Winter-Project-20/wiki/Widgets-in-Flutter-1)
 * [Widgets in Flutter 2](https://github.com/skully-coder/IECSE-App-Winter-Project-20/wiki/Widgets-in-Flutter-2)
+* [Task 1](https://github.com/skully-coder/IECSE-App-Winter-Project-20/wiki/Task-1--:-Make-your-own-Profile)
