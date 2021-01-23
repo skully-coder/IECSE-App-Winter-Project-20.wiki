@@ -158,7 +158,7 @@ Check out this [tutorial](https://www.youtube.com/watch?v=MNMtc7Bas-s) to learn 
 
 If all of this class-nesting is confusing, perhaps this visual of the ```Widget tree``` will help. This is what your current counter application looks like. 
 
-![Widget Tree](https://github.com/skully-coder/IECSE-App-Winter-Project-20/blob/main/Wiki%20Images/widgettree.png)
+![Widget Tree](https://github.com/skully-coder/IECSE-App-Winter-Project-20/blob/main/Wiki%20Images/Task%201/widgettree.png)
 
 ## Sources to refer to:
 
