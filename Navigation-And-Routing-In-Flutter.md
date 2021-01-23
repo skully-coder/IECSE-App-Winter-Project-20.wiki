@@ -46,6 +46,11 @@ onPressed: () {
 }
 ```
 You can also animate your page transition to different curves, tweens and durations. You can find it under the resources section.
+## Managing and Organizing the Folder Structure
+Until now, you have been writing all your code in the `main.dart` file with a single class, most usually the `HomePage` class. But, as you write longer code, with increasing complexity, it will be harder for you to include all your classes, functions and widgets into the same `main.dart` file.  
+To make the code less complex and readable for the developer, we create separate `.dart` files to keep different classes and Widgets. The general convention is to keep a single class in a single `.dart` file and place these files into different folders according to the functions they perform. For example, if we have a set of classes handling the login and sign up of a user in a social media app, we will organise the files in a folder with a name similar to the tasks they perform which in this case is `Authentication`. Similarly, the classes and widgets constituting the home page of the social media app can be classified into the folder name `Home`.
+
+Generally, we name the files in such a way that it maintains similarity to the name of the class inside it.
 
 ## Resources
 * [Navigate to a new screen and back](https://flutter.dev/docs/cookbook/navigation/navigation-basics)
