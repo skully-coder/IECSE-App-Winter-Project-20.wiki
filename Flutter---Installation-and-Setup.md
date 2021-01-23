@@ -10,7 +10,7 @@ We will be using **Flutter** for the entire Domain Bootcamp.
 ## Flutter Doctor
 After you set up Flutter or your local machine, use the command `flutter doctor` to check if Flutter is set up correctly.  
 
-![Flutter Doctor](https://github.com/skully-coder/IECSE-App-Winter-Project-20/blob/main/Wiki%20Images/flutterdoctor.png)
+![Flutter Doctor](https://github.com/skully-coder/IECSE-App-Winter-Project-20/blob/main/Wiki%20Images/Task%201/flutterdoctor.png)
 
 _Flutter Doctor for Windows Doesn't need XCode. Refer to Installation above_
 
@@ -26,7 +26,7 @@ Note: Here, the name of the app must start with a lowercase alphabet.
 
 After creating your app, open your app's root directory in VSCode.  
 
-![Project Structure](https://github.com/skully-coder/IECSE-App-Winter-Project-20/blob/main/Wiki%20Images/projectstructure.png)
+![Project Structure](https://github.com/skully-coder/IECSE-App-Winter-Project-20/blob/main/Wiki%20Images//Task%201/projectstructure.png)
 
 * **lib** : This folder will contain all your code files with the `.dart` extension which is used to render your Flutter app.
 * **lib\main.dart** : This file will contain the code which launches the app, every time you run the app. You will create Flutter Widgets in this file.
