@@ -17,3 +17,4 @@
 ## Week 2
 * [Navigation And Routes in Flutter](https://github.com/skully-coder/IECSE-App-Winter-Project-20/wiki/Navigation-And-Routing-In-Flutter)
 * [Widget In Flutter 3](https://github.com/skully-coder/IECSE-App-Winter-Project-20/wiki/Widgets-In-Flutter---3)
+* [Task 2](https://github.com/skully-coder/IECSE-App-Winter-Project-20/wiki/Task-2)
