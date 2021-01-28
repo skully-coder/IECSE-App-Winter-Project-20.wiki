@@ -13,7 +13,9 @@ The app should look something like this:
 
 ### Try and use different text styles, fonts and images. Look for the information given inside the individual tabs online and add valid/verified facts only. You can add more sections if you want but make sure that the sections in the screenshots are at least present.  
 
-### Documenting Your Work
+***
+
+## Documenting Your Work
 To submit your work for this task, follow these steps :
 * Create a folder named `Task 2`
 * We need you to add only the `assets`, `lib` folders, the `pubspec.yaml` file, and screenshots of your app. *Please note that you have to add all these files and folder in the `Task 2` folder.*  
